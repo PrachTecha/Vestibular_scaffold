@@ -43,7 +43,7 @@ Meghna contributed these workflows. FigX and FigY are provisional labels.
 | [FigX](FigX/README.md) | VGN subtype maps across ganglion sections |
 | [FigY](FigY/README.md) | 3D reconstruction of Lypd1-positive somata |
 
-Each workflow lists its dependencies and input files. Fig. 5c requires external images and curated segmentation files. The FigX manual review tables are missing, so the automated calls may differ from the reviewed results.
+**Python packages** — NumPy, pandas, SciPy, scikit-image, tifffile and Matplotlib. Fig. 5c also uses scikit-learn and roifile. CZI input uses pylibCZIrw, and FigY uses Plotly. For segmentation, FigX and FigY use Cellpose 4 and Fig. 5c specifies Cellpose ≥4.2.
 
 ## Notebook environment
 
