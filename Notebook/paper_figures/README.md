@@ -35,14 +35,15 @@ Figures 1, 2 and 4 use notebooks. The imaging analyses use Python scripts.
 
 ## Spatial imaging
 
-Meghna contributed both workflows. Figure numbers are provisional.
+Meghna contributed these workflows. FigX and FigY are provisional labels.
 
 | Figure | Analysis |
 | --- | --- |
+| [Fig. 5c](Fig5c/README.md) | HiPlex RNAscope ion channel expression by VGN subtype |
 | [FigX](FigX/README.md) | VGN subtype maps across ganglion sections |
 | [FigY](FigY/README.md) | 3D reconstruction of Lypd1-positive somata |
 
-Each workflow lists its dependencies and input files. The FigX manual review tables are missing, so the automated calls may differ from the reviewed results.
+Each workflow lists its dependencies and input files. Fig. 5c requires external images and curated segmentation files. The FigX manual review tables are missing, so the automated calls may differ from the reviewed results.
 
 ## Notebook environment
 
@@ -62,6 +63,7 @@ github_upload/
 ├── README.md               # this file
 ├── requirements.txt
 ├── .gitignore
+├── Fig5c/                  # HiPlex RNAscope
 ├── FigX/                   # spatial maps
 ├── FigY/                   # Lypd1 reconstruction
 ├── _gene_sets.py           # shared metabolic / proteostasis panels
