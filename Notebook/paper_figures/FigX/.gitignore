@@ -1,0 +1,7 @@
+*.czi
+*.tif
+*.tiff
+*.pkl
+work/
+raw/
+!manual_review/**/*.csv

@@ -1,6 +1,6 @@
-# Vestibular scRNA-seq — Code for Figures 1, 2 & 4
+# Vestibular scRNA-seq and spatial imaging
 
-Reproducible notebooks for the figure panels listed below.
+Figures 1, 2 and 4 use notebooks. The imaging analyses use Python scripts.
 
 > *Deep scRNAseq reveals novel heterogeneity among adult VGNs and VHCs.*
 
@@ -33,7 +33,18 @@ Reproducible notebooks for the figure panels listed below.
 
 > Fig 4a uses the original **4-MC** marker panel `[Lypd1, Sall3, Vcan, Lmo3]`. Fig 4c uses the consolidated **3-MC** scheme (Sall3+ folded into the other three) — this is intentional, see Fig4a.ipynb header for the rationale.
 
-## Environment
+## Spatial imaging
+
+Meghna contributed both workflows. Figure numbers are provisional.
+
+| Figure | Analysis |
+| --- | --- |
+| [FigX](FigX/README.md) | VGN subtype maps across ganglion sections |
+| [FigY](FigY/README.md) | 3D reconstruction of Lypd1-positive somata |
+
+Each workflow lists its dependencies and input files. The FigX manual review tables are missing, so the automated calls may differ from the reviewed results.
+
+## Notebook environment
 
 Tested with Python 3.10. Key packages:
 
@@ -51,6 +62,8 @@ github_upload/
 ├── README.md               # this file
 ├── requirements.txt
 ├── .gitignore
+├── FigX/                   # spatial maps
+├── FigY/                   # Lypd1 reconstruction
 ├── _gene_sets.py           # shared metabolic / proteostasis panels
 ├── _dotplot.py             # shared marker_dotmap_simple helper
 ├── Fig1d.ipynb
