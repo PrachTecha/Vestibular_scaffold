@@ -2,7 +2,7 @@
 
 Figures 1, 2 and 4 use notebooks. The imaging analyses use Python scripts.
 
-> *Deep scRNAseq reveals novel heterogeneity among adult VGNs and VHCs.*
+> *A Hierarchical Molecular Scaffold for Vestibular Circuit Organization*
 
 ## Figure 1 — VGN + VHC heterogeneity
 
@@ -35,15 +35,15 @@ Figures 1, 2 and 4 use notebooks. The imaging analyses use Python scripts.
 
 ## Spatial imaging
 
-Meghna contributed these workflows. FigX and FigY are provisional labels.
+Meghna contributed these workflows.
 
 | Figure | Analysis |
 | --- | --- |
 | [Fig. 5c](Fig5c/README.md) | HiPlex RNAscope ion channel expression by VGN subtype |
-| [FigX](FigX/README.md) | VGN subtype maps across ganglion sections |
-| [FigY](FigY/README.md) | 3D reconstruction of Lypd1-positive somata |
+| [Fig. 4d and Suppl. Fig. 10](Fig4d_SupplFig10/README.md) | VGN subtype maps across ganglion sections |
+| [Suppl. Fig. 8d](SupplFig8d/README.md) | 3D reconstruction of Lypd1-positive somata |
 
-**Python packages** — NumPy, pandas, SciPy, scikit-image, tifffile and Matplotlib. Fig. 5c also uses scikit-learn and roifile. CZI input uses pylibCZIrw, and FigY uses Plotly. For segmentation, FigX and FigY use Cellpose 4 and Fig. 5c specifies Cellpose ≥4.2.
+**Python packages** — NumPy, pandas, SciPy, scikit-image, tifffile and Matplotlib. Fig. 5c also uses scikit-learn and roifile. CZI input uses pylibCZIrw, and Suppl. Fig. 8d uses Plotly. For segmentation, Fig. 4d and Suppl. Fig. 10 and Suppl. Fig. 8d use Cellpose 4 and Fig. 5c specifies Cellpose ≥4.2.
 
 ## Notebook environment
 
@@ -64,8 +64,8 @@ github_upload/
 ├── requirements.txt
 ├── .gitignore
 ├── Fig5c/                  # HiPlex RNAscope
-├── FigX/                   # spatial maps
-├── FigY/                   # Lypd1 reconstruction
+├── Fig4d_SupplFig10/       # spatial maps
+├── SupplFig8d/             # Lypd1 reconstruction
 ├── _gene_sets.py           # shared metabolic / proteostasis panels
 ├── _dotplot.py             # shared marker_dotmap_simple helper
 ├── Fig1d.ipynb

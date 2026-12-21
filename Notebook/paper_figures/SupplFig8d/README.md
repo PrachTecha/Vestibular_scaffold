@@ -1,15 +1,15 @@
-# FigY — 3D reconstruction of Lypd1+ somata
+# Suppl. Fig. 8d — 3D reconstruction of Lypd1+ somata
 
 **Input**
 - Six consecutive 14 µm sections from one ganglion, `../czi/Lypd1Cy5_a1.czi` through `Lypd1Cy5_a6.czi`.
 - Lypd1 Cy5 (channel 0) and DAPI (channel 1), 0.312 µm/pixel, superior side up.
 
-**Run** from `FigY/`
+**Run** from `SupplFig8d/`
 
 ```bash
 python 01_register.py ../czi ../registration
 python 02_segment_lypd1.py ../czi ../segmentation
-python 03_model.py ../segmentation ../registration ../figures/FigY
+python 03_model.py ../segmentation ../registration ../figures/Suppl. Fig. 8d
 ```
 
 **Output**
